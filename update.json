@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "applicationId": "com.lilac.anime.enhanced",
   "certificateSha256": "62823547a1b9e6e42619f336e5d4a7dfe408a6de81045773a72b087305cebba5",
-  "tag": "v1.4.4-preview.4",
-  "versionName": "1.4.4-preview.4",
-  "versionCode": 64,
+  "tag": "v1.4.4-preview.5",
+  "versionName": "1.4.4-preview.5",
+  "versionCode": 65,
   "minSdk": 26,
   "apk": {
-    "url": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/download/v1.4.4-preview.4/Lycoris-1.4.4-preview.4-arm64.apk",
+    "url": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/download/v1.4.4-preview.5/Lycoris-1.4.4-preview.5-arm64.apk",
     "bytes": 111646432,
-    "sha256": "2e8d95b96545bc1b3cb34dee2dee61bafdd430ce11710475313ecdc4ea8f998c"
+    "sha256": "6df76670c9a47a2633fb02fa4a3436f5a5d3d47e858c103ba73853eaaaab11aa"
   },
-  "releaseUrl": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/tag/v1.4.4-preview.4",
-  "notes": "RE:Anime 내부 재생을 복구하고, 연결 실패가 무한 로딩으로 이어지는 문제를 수정했습니다. 애니24 새 서버를 연결하고 링크애니 목록과 Animenosub 회차 주소 처리를 개선했습니다. 기존 Lycoris 공개 APK와 같은 인증서로 서명해 앱을 삭제하지 않고 업데이트할 수 있습니다.",
-  "buildCommit": "2c82f82b7eeee3ed06985c98caf07b13bbde9b5b"
+  "releaseUrl": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/tag/v1.4.4-preview.5",
+  "notes": "한국어 자막 검색이 실패하면 Jimaku 일본어 자막을 먼저 확인하도록 자동 선택을 개선했습니다. Kairan·Csora에서 영문명과 로마자 제목도 검색하고, 수정판 회차 파일명과 Csora 묶음 자막을 확인합니다. Jimaku 목록을 열어도 기존 자동 선택이 계속되고, 자막이 적용된 뒤에만 수동 선택이 활성화됩니다.",
+  "buildCommit": "9ada023beac99cf76d86ce7cddc8e998373f59b8"
 }
