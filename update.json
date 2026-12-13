@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "applicationId": "com.lilac.anime.enhanced",
   "certificateSha256": "62823547a1b9e6e42619f336e5d4a7dfe408a6de81045773a72b087305cebba5",
-  "tag": "v1.4.4-preview.5",
-  "versionName": "1.4.4-preview.5",
-  "versionCode": 65,
+  "tag": "v1.4.4-preview.7",
+  "versionName": "1.4.4-preview.7",
+  "versionCode": 67,
   "minSdk": 26,
   "apk": {
-    "url": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/download/v1.4.4-preview.5/Lycoris-1.4.4-preview.5-arm64.apk",
-    "bytes": 111646432,
-    "sha256": "6df76670c9a47a2633fb02fa4a3436f5a5d3d47e858c103ba73853eaaaab11aa"
+    "url": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/download/v1.4.4-preview.7/Lycoris-1.4.4-preview.7-arm64.apk",
+    "bytes": 111654624,
+    "sha256": "8aec6c7c7930c46b1406ba418bbbf19ecdc0d8e2d67e8b87eff163e92d572235"
   },
-  "releaseUrl": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/tag/v1.4.4-preview.5",
-  "notes": "한국어 자막 검색이 실패하면 Jimaku 일본어 자막을 먼저 확인하도록 자동 선택을 개선했습니다. Kairan·Csora에서 영문명과 로마자 제목도 검색하고, 수정판 회차 파일명과 Csora 묶음 자막을 확인합니다. Jimaku 목록을 열어도 기존 자동 선택이 계속되고, 자막이 적용된 뒤에만 수동 선택이 활성화됩니다.",
-  "buildCommit": "9ada023beac99cf76d86ce7cddc8e998373f59b8"
+  "releaseUrl": "https://github.com/lIlIllIIlIlIIlIIllI/Lycoris-updates/releases/tag/v1.4.4-preview.7",
+  "notes": "Preview.5에서 바로 업데이트할 수 있습니다. 미배포 Preview.6 수정도 포함합니다.\n\n## 이번 업데이트\n- **재생** · 주소가 만료되거나 영상이 중간에 끊기면 같은 소스에서 새 주소를 받아 이어봅니다. 반복 실패 시 자동 재시도를 멈춥니다.\n- **자막** · 여러 자막 사이트를 함께 검색하고 한국어를 우선합니다. 빈 캐시와 번역 전환 시 원문이 잠깐 보이는 문제를 개선했습니다.\n- **AI 번역** · 재생 중인 대사를 우선하고 서버 응답에 맞춰 요청량을 조절합니다. 긴 요청 제한과 시간 초과 후 멈춤을 수정했습니다. AI 설정에서 최근 번역 진행 상황을 확인할 수 있습니다.\n- **플레이어** · 설정을 재생, 자막, 번역, 화면, 파일로 나눴습니다. 구간별 음성 싱크와 영상에 박힌 자막 제거 기능을 개선했습니다.\n- **홈과 작품 상세** · 시청작과 내 목록의 방영 소식, 포스터 복구, 한국어 시즌명, RE:Anime 이전·다음 시즌 이동을 추가했습니다. 홈 제목이나 회차 목록의 작품 상세를 누르세요.\n- **연결** · Wi-Fi와 모바일 데이터 사이를 전환할 때 오프라인으로 잘못 표시되는 문제를 수정했습니다.\n\n## 설치\nAndroid 8.0 이상 ARM64용 사전 공개 버전입니다. 기존 공개 서명을 유지했습니다. 설정 → 앱 업데이트 → 새 버전 확인에서 설치할 수 있습니다.",
+  "buildCommit": "eff34f07694968ea379710792465d575549e734c"
 }
